@@ -1,0 +1,1 @@
+# OOP-s-problem-3-in-Python.
